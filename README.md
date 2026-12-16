@@ -26,9 +26,5 @@ A landing page with a lead form and a fully serverless backend. Each submission 
 frontend/   Static site (HTML, CSS, JavaScript)
 lambda/     Lambda function and a console test event
 iam/        Policies for the Lambda role and the S3 bucket
-docs/       Architecture diagram, deployment guide and screenshots
+docs/       Architecture diagram and screenshots
 ```
-
-## Deploy it yourself
-
-Follow the [deployment guide](docs/DEPLOYMENT.md). It covers setup, testing, common errors and cleanup.
