@@ -1,0 +1,13 @@
+# Secrets
+.env
+*.pem
+*.csv
+
+# Dependencies and builds
+node_modules/
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
