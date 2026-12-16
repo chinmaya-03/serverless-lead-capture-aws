@@ -4,23 +4,7 @@ A landing page with a lead form and a fully serverless backend. Each submission 
 
 ## Architecture
 
-![Serverless lead capture architecture on AWS](docs/architecture.png)
-
-*Reference architecture from the original tutorial. This project uses the default CloudFront URL, so Route 53 and Certificate Manager are not included.*
-
-The request flow in this project:
-
-```mermaid
-flowchart LR
-    U[Visitor] -->|HTTPS| CF[CloudFront]
-    CF -->|Origin Access Control| S3[(S3: private bucket)]
-    U -->|POST lead| API[API Gateway]
-    API --> L[Lambda: Node.js]
-    L --> DB[(DynamoDB)]
-    L --> SES[SES]
-    L --> CW[CloudWatch Logs]
-    SES --> O[Business owner]
-```
+![Architecture: CloudFront and S3 serve the site; API Gateway and Lambda process leads into DynamoDB and SES](docs/architecture.svg)
 
 1. CloudFront serves the static site over HTTPS from a private S3 bucket.
 2. The form sends a JSON `POST` from the browser to API Gateway.
@@ -48,8 +32,3 @@ docs/       Architecture diagram, deployment guide and screenshots
 ## Deploy it yourself
 
 Follow the [deployment guide](docs/DEPLOYMENT.md). It covers setup, testing, common errors and cleanup.
-
-## Credits
-
-- Architecture diagram and project idea: the "Build a Serverless Lead Capture on AWS" tutorial by [Pravin Mishra](https://github.com/pravinmishraaws/Ebook).
-- Landing page template: [TemplateMo 588 Ebook Landing](https://templatemo.com/tm-588-ebook-landing).

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#475569"/></marker></defs>
+<rect width="1200" height="500" fill="#fff"/>
+<rect x="260" y="30" width="690" height="440" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="280" y="60" fill="#232f3e" font-size="18" font-weight="bold">AWS Cloud</text>
+<path d="M190,220 H225 V125 H298" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><path d="M190,250 H225 V305 H298" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M470,125 H738" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><path d="M470,305 H518" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M690,305 H738" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><path d="M690,290 H714 V215 H738" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><path d="M690,320 H714 V395 H738" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><path d="M910,305 H998" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text x="604" y="115" fill="#334155" font-size="13" text-anchor="middle">Origin Access Control</text><text x="976" y="295" fill="#334155" font-size="13" text-anchor="middle">Email</text>
+<rect x="20" y="200" width="170" height="70" rx="10" fill="#334155"/><text x="105" y="231" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">Visitor</text><text x="105" y="253" fill="#fff" font-size="13" text-anchor="middle">Web browser</text>
+<rect x="300" y="90" width="170" height="70" rx="10" fill="#7c3aed"/><text x="385" y="121" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">CloudFront</text><text x="385" y="143" fill="#fff" font-size="13" text-anchor="middle">HTTPS website</text>
+<rect x="300" y="270" width="170" height="70" rx="10" fill="#be185d"/><text x="385" y="301" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">API Gateway</text><text x="385" y="323" fill="#fff" font-size="13" text-anchor="middle">POST lead</text>
+<rect x="520" y="270" width="170" height="70" rx="10" fill="#c2410c"/><text x="605" y="301" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">Lambda</text><text x="605" y="323" fill="#fff" font-size="13" text-anchor="middle">Validate and process</text>
+<rect x="740" y="90" width="170" height="70" rx="10" fill="#15803d"/><text x="825" y="121" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">S3</text><text x="825" y="143" fill="#fff" font-size="13" text-anchor="middle">Private bucket</text>
+<rect x="740" y="180" width="170" height="70" rx="10" fill="#1d4ed8"/><text x="825" y="211" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">DynamoDB</text><text x="825" y="233" fill="#fff" font-size="13" text-anchor="middle">Stores leads</text>
+<rect x="740" y="270" width="170" height="70" rx="10" fill="#b91c1c"/><text x="825" y="301" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">SES</text><text x="825" y="323" fill="#fff" font-size="13" text-anchor="middle">Sends notification</text>
+<rect x="740" y="360" width="170" height="70" rx="10" fill="#9d174d"/><text x="825" y="391" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">CloudWatch</text><text x="825" y="413" fill="#fff" font-size="13" text-anchor="middle">Logs</text>
+<rect x="1000" y="270" width="170" height="70" rx="10" fill="#334155"/><text x="1085" y="301" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">Business owner</text><text x="1085" y="323" fill="#fff" font-size="13" text-anchor="middle">Receives lead</text>
+</svg>
